@@ -1,0 +1,47 @@
+# Compiled output
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+out/
+build/
+target/
+
+# Gradle
+.gradle/
+gradle-app.setting
+!gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
+gradle.properties.local
+
+# IDEs
+.idea/
+*.iws
+*.iml
+*.ipr
+.vscode/
+*.code-workspace
+
+# Spring Boot
+HELP.md
+*.log
+application-local.properties
+application-local.yml
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V8
+.Trashes
+Icon
+
+# Environment
+.env
+.env.*
+!.env.example
+.claude
+CLAUDE.md
+.claudeignore

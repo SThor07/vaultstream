@@ -1,0 +1,44 @@
+spring:
+  application:
+    name: ledger-node
+  datasource:
+    url: jdbc:postgresql://localhost:5432/vaultstream
+    username: vault
+    password: vault
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+  flyway:
+    enabled: true
+  data:
+    redis:
+      host: localhost
+      port: 6379
+  kafka:
+    bootstrap-servers: localhost:9092
+    consumer:
+      group-id: ledger-node
+      auto-offset-reset: earliest
+
+server:
+  port: 8081
+
+grpc:
+  server:
+    port: 9090
+
+raft:
+  node-id: node-a
+  peers: localhost:9001,localhost:9002
+  election-timeout-min-ms: 150
+  election-timeout-max-ms: 300
+  heartbeat-interval-ms: 50
+  grpc-port: 9095
+
+logging:
+  level:
+    com.vaultstream: DEBUG

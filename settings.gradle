@@ -1,0 +1,6 @@
+rootProject.name = 'VaultStream'
+
+include 'common'
+include 'api-gateway'
+include 'ledger-node'
+include 'infra'
